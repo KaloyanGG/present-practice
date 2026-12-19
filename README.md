@@ -1,2 +1,3 @@
-# present-practice
-An offline-friendly seven-day daily practice checklist.
+# Present
+
+A local-first seven-day practice checklist. Progress is stored in the browser, and no account or server is required.
