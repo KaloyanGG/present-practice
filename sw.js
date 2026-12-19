@@ -1,5 +1,5 @@
-const CACHE='present-practice-pages-v1';
-const SHELL=['./','./index.html','./app.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='present-practice-pages-v2';
+const SHELL=['./','./index.html','./app.js?v=2','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const root=new URL('./',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL.map(file=>new URL(file,root).href))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('present-practice-pages-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

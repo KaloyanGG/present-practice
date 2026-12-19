@@ -1,4 +1,4 @@
-const days=Array.from({length:7},(_,i)=>'2026-12-'+(20+i));
+const days=Array.from({length:7},(_,i)=>'2026-12-'+(19+i));
 const tasks=[
  {name:'Mindfulness meditation',time:'5 min · after waking up',html:'<p><strong>Purpose:</strong> Notice thoughts without becoming absorbed in them.</p><ol><li>Sit comfortably and set a five-minute timer.</li><li>Breathe naturally. Notice the physical sensations of breathing.</li><li>When a thought, plan or evaluation arises, notice it and gently return to your breath.</li><li>Continue until the timer ends.</li></ol><p>You do not need to relax or empty your mind. If your breath feels uncomfortable, use surrounding sounds or your feet on the floor instead.</p>'},
  {name:'Everyday sensory awareness',time:'2 min · during your shower',html:'<p><strong>Purpose:</strong> Practise presence away from meditation.</p><p>For the first two minutes of your shower, notice the water temperature, sensations on your skin and surrounding sounds. When you get caught up in thoughts, come back to what you are experiencing.</p>'},
